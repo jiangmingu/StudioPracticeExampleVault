@@ -30,3 +30,5 @@
      https://www.zhihu.com/question/26112978
 -  moving poems
      https://www.movingpoems.com/
+- anatomy(分支) of ai system
+     https://anatomyof.ai/

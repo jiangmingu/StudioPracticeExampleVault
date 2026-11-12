@@ -1,0 +1,1 @@
+![[Schwab_Transpositionality and Artistic Research 1.pdf]]
