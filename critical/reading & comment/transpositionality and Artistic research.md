@@ -24,3 +24,40 @@ duchamp first add a moustache and goatee to a postcard reproduction of mona lisa
 
 photography 's own transpositinal character 
 
+ - at stake is the relationship to art and the role of the aesthetic in it 
+ - 审美只是帮助作品获得艺术认可，还是也能改变我们对艺术的理解？
+
+ -  Proactively transposed into a new beginning
+
+Schwab asks whether aesthetic practice merely works within accepted definitions of art, or also challenges and transforms those definitions. For him, aesthetic experience can itself provoke thought.
+
+“Aesthetic” concerns how concrete material constellations are apprehended, rather than simply beauty or artistic value. Understanding how such a constellation works is itself an epistemic activity.
+
+**Key example: Smithson’s Non-Sites.**  
+Rocks and soil enter the gallery and form new relationships with maps, photographs, and texts. The work generates experience and understanding through differences between site and gallery.
+
+**Transposition is more basic than representation.**  
+A photograph involves a material transposition before it is understood as representing something. Focusing exclusively on what it depicts can obscure the differences and relationships produced by that operation.
+
+**Research can be productive before knowledge becomes settled.**  
+Artistic research may sustain inquiry by postponing conclusions, adding relationships, and deepening material engagement. Such uncertainty requires concrete, structured operations.
+
+**Key example: Barthes’s _Camera Lucida_.**  
+Schwab proposes that the book can do more than discuss photography. Through its text, image arrangements, and absent Winter Garden Photograph, it can operate photographically: readers encounter absence through the book as Barthes encounters his deceased mother through a photograph.
+
+**Transposition depends on an apparatus of relationships.**  
+Texts, images, captions, spaces, institutions, and modes of viewing support the operation. Meaning emerges through their interaction and cannot be attributed solely to intention or an isolated object.
+
+**Each project can redefine artistic research.**  
+Schwab advocates a case-by-case approach. A project may generate findings while also changing what we understand by “art” and “research.”
+
+**Core takeaway: Knowledge emerges through transpositional operations; finished outcomes capture only part of that activity.**
+
+art that involves copying or reproduction
+for photograph,  is it a record , or a medium to convey of a theme, 
+
+how such hidden impacts can be made palpable, and what forms of knowledge emerge from attending to the legacies of past industries.
+https://co-berlin.org/en/program/exhibitions/susanne-kriemann
+
+
+
