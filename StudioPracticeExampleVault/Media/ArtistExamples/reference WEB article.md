@@ -32,3 +32,5 @@
      https://www.movingpoems.com/
 - anatomy(分支) of ai system
      https://anatomyof.ai/
+- On the Biology of a Large Language Model
+      https://transformer-circuits.pub/2025/attribution-graphs/biology.html

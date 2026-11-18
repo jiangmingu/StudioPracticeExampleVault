@@ -17,4 +17,7 @@
     #sensationAndPerception 
 - the library of babel
      https://sites.evergreen.edu/politicalshakespeares/wp-content/uploads/sites/226/2015/12/Borges-The-Library-of-Babel.pdf
-  
+- COMPUTING MACHINERY AND INTELLIGENCE
+     https://courses.cs.umbc.edu/471/papers/turing.pdf
+- Unsound Dispatch: 13 Ways of Looking at AI, Art & Music
+     https://unsoundfestival.substack.com/p/unsound-dispatch-13-ways-of-looking
