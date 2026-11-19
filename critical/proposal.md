@@ -9,7 +9,7 @@ title： what you call steady (might change)
 
 The dissertation is divided into two parts: the novel itself, and an analytical section examining the logical framework behind the novel, supporting research, sources of inspiration, and related considerations.
 
-**Sensation and perception (100 Chinese characters)**
+**Sensation and perception 
 
 I begin with sensation and perception to compare how biological organisms and machines acquire information about the world. I provisionally understand sensation as the detection and transformation of environmental stimuli, and perception as the selection, organisation, and interpretation of this information. For ease of understanding, we divide the perceptual process into “acquiring information” and “understanding information”, but in practice, these activities are often intertwined.
 
@@ -21,7 +21,7 @@ Human perception is not passive recording: sensory structures, neural processing
 
 My focus is on the similarities between these two types of systems in their functions and organisation, and on how different perceptual structures can make the same environment appear differently. This provides a starting point for imagining a machine’s own experience, rather than establishing in advance that machines possess the same consciousness as humans.
 
-**Introduction to flicker (100 Chinese characters)**
+**Introduction to flicker 
 
 Flicker that the human eye cannot detect: introduce flicker and consider how machines perceive the flickering lights and screens of the human world. (Explain why screen flicker is a more complex phenomenon.)
 
@@ -29,7 +29,7 @@ Taking library lighting as an example, we perceive the lights with our naked eye
 
 What I want to convey is that the same world, encountered through different bodies and ways of processing information, becomes different experiences. Readers can enter its perspective and gradually come to understand how its world is organised.
 
-**The novel’s premise (200 Chinese characters)**
+**The novel’s premise 
 
 The same lamp may be a stable background for a human, but a series of pulses that interfere with recognition for a particular machine vision system. This creature has been given the ability to perceive the human world, but the human world has not been built around its way of perceiving. Lighting is the first thing to expose this incompatibility, subsequently affecting its daily schedule, the routes it takes, and its relationship with its creator.
 

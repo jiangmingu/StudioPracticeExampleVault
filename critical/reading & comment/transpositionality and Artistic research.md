@@ -58,6 +58,25 @@ for photograph,  is it a record , or a medium to convey of a theme,
 
 how such hidden impacts can be made palpable, and what forms of knowledge emerge from attending to the legacies of past industries.
 https://co-berlin.org/en/program/exhibitions/susanne-kriemann
+**摄影除了记录或表现对象，是否也会通过改变对象所处的关系，产生新的认识？**  
+How does photography generate new understanding by changing the relationships in which its subjects are situated?
+
+> **如果两个物体看起来一样，但它们的历史和关系不同，我们还能把它们看作同一个对象吗？**  
+> **If two objects look identical but have different histories and relationships, can we still regard them as the same object?**
 
 
+Susanne Kriemann
+- 她使用**自放射摄影（autoradiography）**，让放射性物质直接使胶片曝光，无须相机或外部光源；她也把未曝光胶片埋入修复后的矿业废料堆。
+- 她将工作室地板下发现的**炉渣制成颜料、木屑制成纸张**，并把地板纳入展览空间。
+- She uses **autoradiography**, allowing radioactive materials to expose photographic film directly, without a camera or an external light source. She also buries unexposed sheet film in a remediated mine waste heap.
+- She turns **slag found beneath her studio floorboards into pigment and wood shavings into paper**, and incorporates the floorboards into the exhibition space.
+这些作品让工业遗留物从被讨论的主题，进一步成为参与图像和展览生成的材料
+如果不可见的辐射在胶片上留下可见痕迹，观众由此获得了什么认识？哪些理解仍然依赖文字和研究背景？  
+**When invisible radiation leaves a visible trace on film, what can viewers understand from that trace, and what still depends on contextual information?**
 
+如果移除标题、展签或展示空间，作品的意义会如何改变？  
+**How would the work’s meaning change if its title, explanatory text, or exhibition setting were removed?**
+
+**Autoradiography** is an imaging technique in which radiation emitted by a material exposes photographic film, producing a visible trace without a camera or an external light source.
+
+![[Schwab-experimental-systems-future-knowledge-in-artistic-research.pdf]]
