@@ -34,3 +34,5 @@
      https://anatomyof.ai/
 - On the Biology of a Large Language Model
       https://transformer-circuits.pub/2025/attribution-graphs/biology.html
+-  Animals see a world that’s completely invisible to our eyes
+     https://www.allaboutvision.com/eye-care/pets-animals/how-animals-see/

@@ -1,0 +1,1 @@
+human have limit on their sensation , as animal has different sensation 
