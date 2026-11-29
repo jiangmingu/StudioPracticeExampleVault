@@ -8,117 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "12912b515ae24a71",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Film & Photography/Film/article/music.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "music"
-            }
-          },
-          {
-            "id": "3e2c093da483d090",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Film & Photography/Film/pink collar.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "pink collar"
-            }
-          },
-          {
-            "id": "36dbbcb9c2b8a866",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/!!!!!DEADLINE!!!!!!/!!!!!!!DEADLINE!!!!!!!!!.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "!!!!!!!DEADLINE!!!!!!!!!"
-            }
-          },
-          {
-            "id": "abfabe3f3b1183e0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/!!!!!DEADLINE!!!!!!/!!!!!!!DEADLINE!!!!!!!!!.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "!!!!!!!DEADLINE!!!!!!!!!"
-            }
-          },
-          {
-            "id": "dc71878a1d699c20",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "critical/proposal draft.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "proposal draft"
-            }
-          },
-          {
-            "id": "55b7934c6ba9afc0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/Media/ArtistExamples/reference book.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "reference book"
-            }
-          },
-          {
-            "id": "8d9c2c90e95b2f39",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/Analysis of references/2026- 11-02 In Search of Lost Time.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026- 11-02 In Search of Lost Time"
-            }
-          },
-          {
-            "id": "d720f308822f0c1a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/Media/ArtistExamples/reference WEB article.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "reference WEB article"
-            }
-          },
           {
             "id": "38f45fc575dd2e2f",
             "type": "leaf",
@@ -134,77 +23,21 @@
             }
           },
           {
-            "id": "ed9567fb351ae5fd",
+            "id": "93fb9f47e7000886",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "StudioPracticeExampleVault/DailyNotes/10-29 Oracle machine.md",
+                "file": "Arduino/esp32 - cam.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10-29 Oracle machine"
-            }
-          },
-          {
-            "id": "4cbe1a2d27cec656",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/FeedbackNotes/00.00.26 Template.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "00.00.26 Template"
-            }
-          },
-          {
-            "id": "f779eda17f887e6c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/FeedbackNotes/feed back.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "feed back"
-            }
-          },
-          {
-            "id": "9ed4437597bcb8bd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/Media/ArtistExamples/artist and art reference.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "artist and art reference"
-            }
-          },
-          {
-            "id": "8b5b17434cb22eb8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "StudioPracticeExampleVault/Media/ArtistExamples/reference book.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "reference book"
+              "title": "esp32 - cam"
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -282,7 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2026-11-26 automatic writing.md",
+                "file": "Arduino/esp32 - cam.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -371,28 +204,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "38f45fc575dd2e2f",
+  "active": "0cc020652502c549",
   "lastOpenFiles": [
-    "StudioPracticeExampleVault/Media/ArtistExamples/reference WEB article.md",
     "2026-11-26 automatic writing.md",
+    "Arduino/esp32 - cam.md",
+    "Arduino",
+    "Film & Photography/Film/pink collar.md",
+    "StudioPracticeExampleVault/Media/ArtistExamples/reference WEB article.md",
+    "StudioPracticeExampleVault/Analysis of references/2026- 11-02 In Search of Lost Time.md",
+    "StudioPracticeExampleVault/Media/ArtistExamples/reference book.md",
+    "critical/proposal draft.md",
+    "StudioPracticeExampleVault/!!!!!DEADLINE!!!!!!/!!!!!!!DEADLINE!!!!!!!!!.md",
+    "StudioPracticeExampleVault/Media/ArtistExamples/artist and art reference.md",
+    "StudioPracticeExampleVault/FeedbackNotes/feed back.md",
+    "StudioPracticeExampleVault/FeedbackNotes/00.00.26 Template.md",
+    "StudioPracticeExampleVault/DailyNotes/10-29 Oracle machine.md",
     "StudioPracticeExampleVault/Analysis of references/2026-11-22  Brightness Variation over One Cycle for Different Light Sources.md",
     "StudioPracticeExampleVault/Media/MySketches/sketches.canvas",
     "StudioPracticeExampleVault/Media/MySketches/mind map.canvas",
     "Untitled",
-    "StudioPracticeExampleVault/Analysis of references/2026- 11-02 In Search of Lost Time.md",
     "StudioPracticeExampleVault/Analysis of references/2026-10-19Do animals perceive time differently from humans?.md",
     "critical/reading & comment/transpositionality and Artistic research.md",
-    "StudioPracticeExampleVault/DailyNotes/10-29 Oracle machine.md",
-    "StudioPracticeExampleVault/FeedbackNotes/00.00.26 Template.md",
-    "StudioPracticeExampleVault/FeedbackNotes/feed back.md",
     "Pasted image 20261109153712.png",
     "critical/proposal.md",
-    "StudioPracticeExampleVault/Media/ArtistExamples/artist and art reference.md",
-    "StudioPracticeExampleVault/Media/ArtistExamples/reference book.md",
     "Schwab-experimental-systems-future-knowledge-in-artistic-research.pdf",
     "critical/reading/Transpositionality and Artistic Research.md",
-    "StudioPracticeExampleVault/!!!!!DEADLINE!!!!!!/!!!!!!!DEADLINE!!!!!!!!!.md",
-    "critical/proposal draft.md",
     "poetic/midterm.md",
     "StudioPracticeExampleVault/DailyNotes/10-20 proposal draft.md",
     "StudioPracticeExampleVault/Analysis of references/2026-10-19- jumping spider’s eyes.md",
@@ -408,9 +244,7 @@
     "StudioPracticeExampleVault/Dumping ground.md",
     "Film & Photography/Film/article/film ref reading list.md",
     "StudioPracticeExampleVault/Analysis of references/2026-10-19-How Animals Perceive Time.md",
-    "StudioPracticeExampleVault/!!!!!DEADLINE!!!!!!/tin.md",
     "Screenshot 2026-10-30 at 21.47.32.png",
-    "mingu's statement/film & art.md",
     "mingu's statement",
     "Film & Photography/photography/Yueze Zeng/reference.canvas",
     "StudioPracticeExampleVault/pics/DSC02034.jpg",
@@ -421,7 +255,6 @@
     "Film & Photography/photography/Yueze Zeng/Pics/2a12786d72830976a8e8348ba9560ab8.jpg",
     "Film & Photography/photography/Yueze Zeng/Pics/CEF03EB7-F10A-4386-8395-957C4B5E6D84 2.jpg",
     "Film & Photography/photography/Yueze Zeng/Pics",
-    "Film & Photography/photography/Yueze Zeng",
     "Untitled 4.canvas",
     "Untitled 3.canvas",
     "Untitled 2.canvas"
