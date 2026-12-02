@@ -21,3 +21,6 @@
      https://courses.cs.umbc.edu/471/papers/turing.pdf
 - Unsound Dispatch: 13 Ways of Looking at AI, Art & Music
      https://unsoundfestival.substack.com/p/unsound-dispatch-13-ways-of-looking
+ - writing Machine -- N 
+     https://monoskop.org/images/b/bf/Hayles_N_Katherine_Writing_Machines.pdf
+- 

@@ -1,3 +1,5 @@
+- https://natureofcode.com/ code!
+- 
 1. assembled object mimicking sexual intercourse
      https://www.youtube.com/watch?v=2sWpoPVwamQ&rco=1
 

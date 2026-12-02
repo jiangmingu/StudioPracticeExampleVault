@@ -13,3 +13,10 @@
      https://www.lilianelijn.com/archive/pom01.html
  - 安野光雅
      https://play2020.jp/article/anno/
+ - fan
+     https://www.instagram.com/reel/DeidqbbRqTp/?cnvx=MWJqbDB2c2trcTducg==
+- il pleut 
+     https://www.moma.org/interactives/exhibitions/2012/inventingabstraction/?work=17
+ - David bowen 
+     https://www.dwbowen.com/telepresent-wind
+ 
