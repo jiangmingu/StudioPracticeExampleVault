@@ -1,0 +1,7 @@
+- functioning itself & acedemic in uni?
+-  davinci & duchamp
+- why should we call arts , 
+- system of arts
+- how can art propresent or arrtibute in industry 
+- how arts shape our technology
+- 

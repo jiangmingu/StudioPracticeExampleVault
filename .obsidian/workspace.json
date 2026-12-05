@@ -8,32 +8,45 @@
         "type": "tabs",
         "children": [
           {
-          {
-            "id": "38f45fc575dd2e2f",
+            "id": "e5d992d73b9bcec9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-11-26 automatic writing.md",
+                "file": "poetic/movement.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-26 automatic writing"
+              "title": "movement"
             }
           },
           {
-            "id": "93fb9f47e7000886",
+            "id": "25cd12edc9c13698",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Arduino/esp32 - cam.md",
+                "file": "StudioPracticeExampleVault/Analysis of references/10-20-How Can Webb Study the Early Universe?.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "esp32 - cam"
+              "title": "10-20-How Can Webb Study the Early Universe?"
+            }
+          },
+          {
+            "id": "babb0a875ab5907a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "contemporary arts.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "contemporary arts"
             }
           }
         ],
@@ -71,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "10-29",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -115,7 +128,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Arduino/esp32 - cam.md",
+                "file": "StudioPracticeExampleVault/Analysis of references/10-20-How Can Webb Study the Early Universe?.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -204,46 +217,86 @@
       "bases:Create new base": false
     }
   },
-  "active": "0cc020652502c549",
+  "floating": {
+    "id": "012562a7368f0380",
+    "type": "floating",
+    "children": [
+      {
+        "id": "3b3dbfcf13dd15fe",
+        "type": "window",
+        "children": [
+          {
+            "id": "9813b7e323d4916c",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "5c670e82dd497f36",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "StudioPracticeExampleVault/Proposal/WIP 1 Proposal.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "WIP 1 Proposal"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 20,
+        "y": 77,
+        "width": 656,
+        "height": 849,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "25cd12edc9c13698",
   "lastOpenFiles": [
-    "2026-11-26 automatic writing.md",
-    "Arduino/esp32 - cam.md",
-    "Arduino",
-    "Film & Photography/Film/pink collar.md",
-    "StudioPracticeExampleVault/Media/ArtistExamples/reference WEB article.md",
     "StudioPracticeExampleVault/Analysis of references/2026- 11-02 In Search of Lost Time.md",
+    "StudioPracticeExampleVault/Analysis of references/2026-10-19- jumping spider’s eyes.md",
+    "StudioPracticeExampleVault/Analysis of references/2026-10-19-How Animals Perceive Time.md",
+    "StudioPracticeExampleVault/Analysis of references/2026-10-19-Sensation and Perception.md",
+    "StudioPracticeExampleVault/DailyNotes/10-20 proposal draft.md",
+    "StudioPracticeExampleVault/DailyNotes/2026-11-26 automatic writing.md",
+    "StudioPracticeExampleVault/Media/ArtistExamples/reference WEB article.md",
     "StudioPracticeExampleVault/Media/ArtistExamples/reference book.md",
+    "StudioPracticeExampleVault/Viva/WIP 1 viva.md",
+    "contemporary arts.md",
+    "StudioPracticeExampleVault/Proposal/WIP 1 Proposal.md",
+    "StudioPracticeExampleVault/Proposal/wip 1 draft -11-30.md",
+    "StudioPracticeExampleVault/Viva",
+    "StudioPracticeExampleVault/FeedbackNotes/2026-11-30 email with mattia.md",
     "critical/proposal draft.md",
-    "StudioPracticeExampleVault/!!!!!DEADLINE!!!!!!/!!!!!!!DEADLINE!!!!!!!!!.md",
+    "critical/proposal.md",
+    "critical/reading & comment/transpositionality and Artistic research.md",
+    "critical/reading/Transpositionality and Artistic Research.md",
     "StudioPracticeExampleVault/Media/ArtistExamples/artist and art reference.md",
+    "poetic/gravity ,kinetic literature.md",
+    "poetic/movement.md",
+    "poetic/midterm.md",
     "StudioPracticeExampleVault/FeedbackNotes/feed back.md",
     "StudioPracticeExampleVault/FeedbackNotes/00.00.26 Template.md",
+    "StudioPracticeExampleVault/FeedbackNotes/23.09.26 Example.md",
+    "StudioPracticeExampleVault/Question/Question.md",
     "StudioPracticeExampleVault/DailyNotes/10-29 Oracle machine.md",
-    "StudioPracticeExampleVault/Analysis of references/2026-11-22  Brightness Variation over One Cycle for Different Light Sources.md",
+    "Schwab_Transpositionality and Artistic Research.pdf",
+    "Arduino",
     "StudioPracticeExampleVault/Media/MySketches/sketches.canvas",
     "StudioPracticeExampleVault/Media/MySketches/mind map.canvas",
     "Untitled",
-    "StudioPracticeExampleVault/Analysis of references/2026-10-19Do animals perceive time differently from humans?.md",
-    "critical/reading & comment/transpositionality and Artistic research.md",
     "Pasted image 20261109153712.png",
-    "critical/proposal.md",
     "Schwab-experimental-systems-future-knowledge-in-artistic-research.pdf",
-    "critical/reading/Transpositionality and Artistic Research.md",
-    "poetic/midterm.md",
-    "StudioPracticeExampleVault/DailyNotes/10-20 proposal draft.md",
-    "StudioPracticeExampleVault/Analysis of references/2026-10-19- jumping spider’s eyes.md",
-    "StudioPracticeExampleVault/Analysis of references/10-20-How Can Webb Study the Early Universe?.md",
     "Schwab_Transpositionality and Artistic Research 1.pdf",
     "critical/reading",
-    "Schwab_Transpositionality and Artistic Research.pdf",
     "critical/reading & comment",
-    "poetic/movement.md",
     "Pasted image 20261109153746.png",
-    "StudioPracticeExampleVault/Proposal/WIP 1 Proposal.md",
     "critical",
-    "StudioPracticeExampleVault/Dumping ground.md",
-    "Film & Photography/Film/article/film ref reading list.md",
-    "StudioPracticeExampleVault/Analysis of references/2026-10-19-How Animals Perceive Time.md",
     "Screenshot 2026-10-30 at 21.47.32.png",
     "mingu's statement",
     "Film & Photography/photography/Yueze Zeng/reference.canvas",
@@ -254,7 +307,6 @@
     "Film & Photography/photography/Yueze Zeng/Pics/5e9193875c367bc7bc1106de1c5a8d90.jpg",
     "Film & Photography/photography/Yueze Zeng/Pics/2a12786d72830976a8e8348ba9560ab8.jpg",
     "Film & Photography/photography/Yueze Zeng/Pics/CEF03EB7-F10A-4386-8395-957C4B5E6D84 2.jpg",
-    "Film & Photography/photography/Yueze Zeng/Pics",
     "Untitled 4.canvas",
     "Untitled 3.canvas",
     "Untitled 2.canvas"
